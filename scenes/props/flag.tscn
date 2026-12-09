@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://resources/frames/flag.tres" id="1_e"]
+[ext_resource type="Script" path="res://scripts/entities/anim_prop.gd" id="2_e"]
+
+[node name="Flag" type="AnimatedSprite2D"]
+offset = Vector2(0, -46)
+sprite_frames = ExtResource("1_e")
+animation = &"default"
+script = ExtResource("2_e")
+speed_variance = 0.3

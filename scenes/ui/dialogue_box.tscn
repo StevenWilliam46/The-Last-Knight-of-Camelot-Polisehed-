@@ -1,0 +1,314 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/dialogue_box.gd" id="1_dlg"]
+[ext_resource type="Texture2D" path="res://assets/ui/dlg_panel.png" id="2_dlg"]
+[ext_resource type="Texture2D" path="res://assets/ui/dlg_frame.png" id="3_dlg"]
+[ext_resource type="Texture2D" path="res://assets/ui/dlg_ribbon_yellow.png" id="4_dlg"]
+[ext_resource type="Texture2D" path="res://assets/ui/dlg_arrow_down.png" id="5_dlg"]
+[ext_resource type="Texture2D" path="res://assets/ui/key.png" id="6_dlg"]
+[ext_resource type="FontFile" path="res://assets/fonts/PixelifySans-Regular.ttf" id="7_dlg"]
+[ext_resource type="FontFile" path="res://assets/fonts/PixelifySans-Bold.ttf" id="8_dlg"]
+[ext_resource type="FontFile" path="res://assets/fonts/Jersey10-Regular.ttf" id="9_dlg"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_01.png" id="10_dlg"]
+
+[sub_resource type="StyleBoxTexture" id="Style_panel"]
+texture = ExtResource("2_dlg")
+texture_margin_left = 64.0
+texture_margin_top = 64.0
+texture_margin_right = 64.0
+texture_margin_bottom = 64.0
+
+[sub_resource type="StyleBoxTexture" id="Style_frame"]
+texture = ExtResource("3_dlg")
+texture_margin_left = 64.0
+texture_margin_top = 64.0
+texture_margin_right = 64.0
+texture_margin_bottom = 64.0
+
+[sub_resource type="StyleBoxTexture" id="Style_ribbon"]
+texture = ExtResource("4_dlg")
+texture_margin_left = 48.0
+texture_margin_top = 8.0
+texture_margin_right = 48.0
+texture_margin_bottom = 10.0
+content_margin_left = 52.0
+content_margin_top = 4.0
+content_margin_right = 52.0
+content_margin_bottom = 14.0
+
+[sub_resource type="StyleBoxTexture" id="Style_choices"]
+texture = ExtResource("3_dlg")
+texture_margin_left = 64.0
+texture_margin_top = 64.0
+texture_margin_right = 64.0
+texture_margin_bottom = 64.0
+content_margin_left = 18.0
+content_margin_top = 18.0
+content_margin_right = 18.0
+content_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxEmpty" id="Style_choice_normal"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxFlat" id="Style_choice_hover"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+bg_color = Color(0.96, 0.78, 0.36, 0.38)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="Style_choice_focus"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+bg_color = Color(0.96, 0.74, 0.3, 0.55)
+border_width_left = 4
+border_color = Color(0.72, 0.45, 0.16, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="DialogueBox" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_dlg")
+
+[node name="Shade" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -340.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="TopBar" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = -40.0
+offset_bottom = -6.0
+grow_horizontal = 2
+mouse_filter = 2
+color = Color(0.03, 0.02, 0.05, 0.85)
+
+[node name="Box" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -500.0
+offset_top = -222.0
+offset_right = 500.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="Box"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_panel")
+
+[node name="Text" type="RichTextLabel" parent="Box"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 210.0
+offset_top = 34.0
+offset_right = -44.0
+offset_bottom = -44.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_colors/default_color = Color(0.965, 0.925, 0.84, 1)
+theme_override_colors/font_shadow_color = Color(0.05, 0.04, 0.08, 0.65)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/line_separation = 7
+theme_override_fonts/normal_font = ExtResource("7_dlg")
+theme_override_fonts/bold_font = ExtResource("8_dlg")
+theme_override_font_sizes/normal_font_size = 22
+theme_override_font_sizes/bold_font_size = 22
+bbcode_enabled = true
+text = "Sir Cyrus. You came. The last of my knights..."
+scroll_active = false
+
+[node name="Footer" type="HBoxContainer" parent="Box"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -46.0
+offset_right = -36.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="Counter" type="Label" parent="Box/Footer"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_colors/font_color = Color(0.72, 0.68, 0.62, 0.85)
+theme_override_fonts/font = ExtResource("7_dlg")
+theme_override_font_sizes/font_size = 15
+text = "1 / 6"
+
+[node name="Continue" type="Control" parent="Box/Footer"]
+custom_minimum_size = Vector2(64, 30)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Key" type="TextureRect" parent="Box/Footer/Continue"]
+layout_mode = 0
+offset_right = 28.0
+offset_bottom = 28.0
+mouse_filter = 2
+texture = ExtResource("6_dlg")
+expand_mode = 1
+
+[node name="KeyLabel" type="Label" parent="Box/Footer/Continue/Key"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.24, 0.17, 0.12, 1)
+theme_override_fonts/font = ExtResource("8_dlg")
+theme_override_font_sizes/font_size = 16
+text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Arrow" type="TextureRect" parent="Box/Footer/Continue"]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 4.0
+offset_right = 60.0
+offset_bottom = 22.0
+mouse_filter = 2
+texture = ExtResource("5_dlg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PortraitFrame" type="Panel" parent="Box"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = -58.0
+offset_right = 192.0
+offset_bottom = 112.0
+pivot_offset = Vector2(85, 85)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_frame")
+
+[node name="Portrait" type="TextureRect" parent="Box/PortraitFrame"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 9.0
+offset_right = -9.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(76, 76)
+mouse_filter = 2
+texture = ExtResource("10_dlg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameRibbon" type="PanelContainer" parent="Box"]
+layout_mode = 0
+offset_left = 200.0
+offset_top = -34.0
+offset_right = 420.0
+offset_bottom = 22.0
+pivot_offset = Vector2(20, 28)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_ribbon")
+
+[node name="NameLabel" type="Label" parent="Box/NameRibbon"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.88, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.1, 0.12, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("9_dlg")
+theme_override_font_sizes/font_size = 32
+text = "King Arthur"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Choices" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = -240.0
+offset_right = 490.0
+offset_bottom = -240.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_choices")
+
+[node name="List" type="VBoxContainer" parent="Choices"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ChoiceTemplate" type="Button" parent="."]
+visible = false
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 0
+offset_right = 360.0
+offset_bottom = 42.0
+focus_mode = 2
+theme_override_colors/font_color = Color(0.24, 0.17, 0.12, 1)
+theme_override_colors/font_hover_color = Color(0.24, 0.17, 0.12, 1)
+theme_override_colors/font_focus_color = Color(0.2, 0.12, 0.06, 1)
+theme_override_colors/font_pressed_color = Color(0.2, 0.12, 0.06, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/h_separation = 10
+theme_override_fonts/font = ExtResource("8_dlg")
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("Style_choice_normal")
+theme_override_styles/hover = SubResource("Style_choice_hover")
+theme_override_styles/pressed = SubResource("Style_choice_focus")
+theme_override_styles/focus = SubResource("Style_choice_focus")
+text = "1   Show me your wares."
+alignment = 0

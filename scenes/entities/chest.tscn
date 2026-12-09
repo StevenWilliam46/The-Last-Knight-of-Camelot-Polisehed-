@@ -1,0 +1,88 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/entities/chest.gd" id="1_e"]
+[ext_resource type="Texture2D" path="res://assets/fx/light.png" id="2_e"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/chest_wood.tres" id="3_e"]
+[ext_resource type="Texture2D" path="res://assets/fx/seal.png" id="4_e"]
+[ext_resource type="Texture2D" path="res://assets/fx/spark.png" id="5_e"]
+[ext_resource type="Texture2D" path="res://assets/ui/key.png" id="6_e"]
+[ext_resource type="FontFile" path="res://assets/fonts/PixelifySans-Bold.ttf" id="7_e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(68, 28)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2"]
+radius = 56
+
+[node name="Chest" type="StaticBody2D"]
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("1_e")
+
+[node name="Light" type="PointLight2D" parent="."]
+position = Vector2(0, -26)
+color = Color(1, 0.82, 0.48, 1)
+energy = 0.6
+texture = ExtResource("2_e")
+texture_scale = 1
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("3_e")
+animation = &"closed"
+
+[node name="Seal" type="Sprite2D" parent="."]
+z_index = 5
+position = Vector2(0, -34)
+visible = false
+modulate = Color(1, 1, 1, 0.85)
+texture = ExtResource("4_e")
+
+[node name="Sparkle" type="CPUParticles2D" parent="."]
+position = Vector2(0, -40)
+amount = 6
+lifetime = 1.4
+texture = ExtResource("5_e")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 14)
+direction = Vector2(0, -1)
+spread = 20
+gravity = Vector2(0, -10)
+initial_velocity_min = 6
+initial_velocity_max = 14
+scale_amount_min = 0.25
+scale_amount_max = 0.5
+color = Color(1, 0.95, 0.7, 0.85)
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Interact" type="Area2D" parent="."]
+position = Vector2(0, -16)
+collision_layer = 16
+collision_mask = 0
+monitoring = false
+
+[node name="Shape" type="CollisionShape2D" parent="Interact"]
+shape = SubResource("CircleShape2D_2")
+
+[node name="KeyPrompt" type="Node2D" parent="."]
+z_index = 60
+position = Vector2(0, -86)
+
+[node name="Key" type="Sprite2D" parent="KeyPrompt"]
+scale = Vector2(2, 2)
+texture = ExtResource("6_e")
+
+[node name="E" type="Label" parent="KeyPrompt"]
+offset_left = -12
+offset_top = -15
+offset_right = 12
+offset_bottom = 11
+theme_override_colors/font_color = Color(0.24, 0.17, 0.12, 1)
+theme_override_fonts/font = ExtResource("7_e")
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "E"

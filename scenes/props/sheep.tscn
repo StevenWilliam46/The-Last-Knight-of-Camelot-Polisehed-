@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/entities/critter.gd" id="1_e"]
+[ext_resource type="Texture2D" path="res://assets/fx/shadow.png" id="2_e"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/sheep.tres" id="3_e"]
+
+[node name="Sheep" type="Node2D"]
+script = ExtResource("1_e")
+
+[node name="Shadow" type="Sprite2D" parent="."]
+position = Vector2(0, -4)
+scale = Vector2(0.6, 0.45)
+texture = ExtResource("2_e")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+offset = Vector2(0, -20)
+sprite_frames = ExtResource("3_e")
+animation = &"idle"

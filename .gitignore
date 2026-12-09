@@ -1,0 +1,16 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exported builds (too large for GitHub, publish via Releases instead)
+*.exe
+*.pck
+/build/
+/export/
+
+# Misc
+*.bak
+*.log
+logs/
+.DS_Store
+Thumbs.db

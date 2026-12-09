@@ -1,0 +1,1945 @@
+[gd_scene load_steps=112 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/prologue.gd" id="1_x"]
+[ext_resource type="Texture2D" path="res://assets/story/thornbury_ground.png" id="2_x"]
+[ext_resource type="PackedScene" path="res://scenes/props/tree_4.tscn" id="3_x"]
+[ext_resource type="PackedScene" path="res://scenes/props/tree_2.tscn" id="4_x"]
+[ext_resource type="PackedScene" path="res://scenes/props/tree_1.tscn" id="5_x"]
+[ext_resource type="PackedScene" path="res://scenes/props/tree_3.tscn" id="6_x"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/Buildings/Red Buildings/House1.png" id="7_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/fire.tres" id="8_x"]
+[ext_resource type="Script" path="res://scripts/entities/anim_prop.gd" id="9_x"]
+[ext_resource type="Texture2D" path="res://assets/fx/light.png" id="10_x"]
+[ext_resource type="Script" path="res://scripts/entities/flicker_light.gd" id="11_x"]
+[ext_resource type="Texture2D" path="res://assets/fx/dot.png" id="12_x"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/Buildings/Yellow Buildings/House2.png" id="13_x"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/Buildings/Blue Buildings/Tower.png" id="14_x"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/Buildings/Red Buildings/House3.png" id="15_x"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/Buildings/Yellow Buildings/House1.png" id="16_x"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/Buildings/Red Buildings/House2.png" id="17_x"]
+[ext_resource type="Texture2D" path="res://assets/props/campfire_logs.png" id="18_x"]
+[ext_resource type="Texture2D" path="res://assets/props/barrel.png" id="19_x"]
+[ext_resource type="Texture2D" path="res://assets/props/crate.png" id="20_x"]
+[ext_resource type="Texture2D" path="res://assets/fx/shadow.png" id="21_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/torch_purple.tres" id="22_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/torch_red.tres" id="23_x"]
+[ext_resource type="Script" path="res://scripts/story/runner.gd" id="24_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/tnt_red.tres" id="25_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_guard_warrior.tres" id="26_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_lancer.tres" id="27_x"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/Units/Black Units/Warrior/Warrior_Idle.png" id="28_x"]
+[ext_resource type="Texture2D" path="res://Asset/Tiny Swords Godot 2/Tiny Swords (Free Pack)/Units/Black Units/Warrior/Warrior_Run.png" id="29_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_villager_red.tres" id="30_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_villager_purple.tres" id="31_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_farmer.tres" id="32_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/throne_room_bg.png" id="33_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/crest.png" id="34_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/banner_blue.png" id="35_x"]
+[ext_resource type="Texture2D" path="res://assets/props/throne.png" id="36_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_king.tres" id="37_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_captain.tres" id="38_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/brazier.png" id="39_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/pillar.png" id="40_x"]
+[ext_resource type="PackedScene" path="res://scenes/ui/dialogue_box.tscn" id="41_x"]
+[ext_resource type="FontFile" path="res://assets/fonts/Jersey10-Regular.ttf" id="42_x"]
+[ext_resource type="FontFile" path="res://assets/fonts/PixelifySans-Regular.ttf" id="43_x"]
+[ext_resource type="FontFile" path="res://assets/fonts/PixelifySans-Bold.ttf" id="44_x"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_1"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_2"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_3"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_4"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_5"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_6"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_7"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_8"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_9"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_10"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_11"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_12"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_13"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_14"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_15"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_16"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_17"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_18"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_19"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_20"]
+offsets = PackedFloat32Array(0, 0.25, 1)
+colors = PackedColorArray(0.25, 0.2, 0.24, 0, 0.22, 0.18, 0.22, 0.55, 0.2, 0.17, 0.2, 0)
+
+[sub_resource type="Gradient" id="Gradient_21"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.85, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_22"]
+atlas = ExtResource("28_x")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23"]
+atlas = ExtResource("28_x")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_24"]
+atlas = ExtResource("28_x")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_25"]
+atlas = ExtResource("28_x")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_26"]
+atlas = ExtResource("28_x")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27"]
+atlas = ExtResource("28_x")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28"]
+atlas = ExtResource("28_x")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_29"]
+atlas = ExtResource("28_x")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30"]
+atlas = ExtResource("29_x")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31"]
+atlas = ExtResource("29_x")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32"]
+atlas = ExtResource("29_x")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33"]
+atlas = ExtResource("29_x")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_34"]
+atlas = ExtResource("29_x")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_35"]
+atlas = ExtResource("29_x")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_36"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_22")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_25")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_26")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_28")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_29")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_35")
+}],
+"loop": true,
+"name": &"run",
+"speed": 12.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_37"]
+atlas = ExtResource("35_x")
+region = Rect2(0, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38"]
+atlas = ExtResource("35_x")
+region = Rect2(52, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_39"]
+atlas = ExtResource("35_x")
+region = Rect2(104, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_40"]
+atlas = ExtResource("35_x")
+region = Rect2(156, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41"]
+atlas = ExtResource("35_x")
+region = Rect2(208, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_42"]
+atlas = ExtResource("35_x")
+region = Rect2(260, 0, 52, 124)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_43"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_37")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_39")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_40")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_42")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_44"]
+atlas = ExtResource("35_x")
+region = Rect2(0, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_45"]
+atlas = ExtResource("35_x")
+region = Rect2(52, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_46"]
+atlas = ExtResource("35_x")
+region = Rect2(104, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_47"]
+atlas = ExtResource("35_x")
+region = Rect2(156, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_48"]
+atlas = ExtResource("35_x")
+region = Rect2(208, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_49"]
+atlas = ExtResource("35_x")
+region = Rect2(260, 0, 52, 124)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_50"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_44")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_45")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_46")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_47")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_48")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_49")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_51"]
+atlas = ExtResource("35_x")
+region = Rect2(0, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52"]
+atlas = ExtResource("35_x")
+region = Rect2(52, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_53"]
+atlas = ExtResource("35_x")
+region = Rect2(104, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_54"]
+atlas = ExtResource("35_x")
+region = Rect2(156, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_55"]
+atlas = ExtResource("35_x")
+region = Rect2(208, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_56"]
+atlas = ExtResource("35_x")
+region = Rect2(260, 0, 52, 124)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_57"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_51")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_53")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_54")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_55")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_56")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58"]
+atlas = ExtResource("35_x")
+region = Rect2(0, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_59"]
+atlas = ExtResource("35_x")
+region = Rect2(52, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_60"]
+atlas = ExtResource("35_x")
+region = Rect2(104, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61"]
+atlas = ExtResource("35_x")
+region = Rect2(156, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_62"]
+atlas = ExtResource("35_x")
+region = Rect2(208, 0, 52, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_63"]
+atlas = ExtResource("35_x")
+region = Rect2(260, 0, 52, 124)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_64"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_58")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_59")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_60")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_61")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_62")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_63")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5
+}]
+
+[sub_resource type="Gradient" id="Gradient_65"]
+offsets = PackedFloat32Array(0, 0.3, 1)
+colors = PackedColorArray(1, 0.7, 0.3, 0, 1, 0.6, 0.25, 0.8, 1, 0.4, 0.1, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_66"]
+bg_color = Color(0.2, 0.15, 0.2, 0.8)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_67"]
+bg_color = Color(1, 0.84, 0.36, 1)
+
+[node name="Prologue" type="Node2D"]
+script = ExtResource("1_x")
+
+[node name="Void" type="ColorRect" parent="."]
+z_index = -20
+offset_left = -3000.0
+offset_top = -2000.0
+offset_right = 6000.0
+offset_bottom = 6000.0
+mouse_filter = 2
+color = Color(0.07, 0.05, 0.09, 1)
+
+[node name="Lights" type="Node2D" parent="."]
+
+[node name="Town" type="Node2D" parent="."]
+
+[node name="Ground" type="Sprite2D" parent="Town"]
+z_index = -10
+centered = false
+texture = ExtResource("2_x")
+
+[node name="YSort" type="Node2D" parent="Town"]
+y_sort_enabled = true
+position = Vector2(0, 200)
+
+[node name="Lights" type="Node2D" parent="Town"]
+position = Vector2(0, 200)
+
+[node name="FX" type="Node2D" parent="Town"]
+position = Vector2(0, 200)
+z_index = 30
+
+[node name="Tree0" parent="Town/YSort" instance=ExtResource("3_x")]
+position = Vector2(60, 300)
+
+[node name="Tree1" parent="Town/YSort" instance=ExtResource("3_x")]
+position = Vector2(300, 260)
+
+[node name="Tree2" parent="Town/YSort" instance=ExtResource("3_x")]
+position = Vector2(820, 280)
+
+[node name="Tree3" parent="Town/YSort" instance=ExtResource("4_x")]
+position = Vector2(1120, 240)
+
+[node name="Tree4" parent="Town/YSort" instance=ExtResource("4_x")]
+position = Vector2(1380, 300)
+
+[node name="Tree5" parent="Town/YSort" instance=ExtResource("3_x")]
+position = Vector2(1680, 260)
+
+[node name="Tree6" parent="Town/YSort" instance=ExtResource("4_x")]
+position = Vector2(1960, 250)
+
+[node name="Tree7" parent="Town/YSort" instance=ExtResource("5_x")]
+position = Vector2(2150, 330)
+
+[node name="Tree8" parent="Town/YSort" instance=ExtResource("3_x")]
+position = Vector2(60, 820)
+
+[node name="Tree9" parent="Town/YSort" instance=ExtResource("6_x")]
+position = Vector2(2160, 900)
+
+[node name="Tree10" parent="Town/YSort" instance=ExtResource("4_x")]
+position = Vector2(60, 1320)
+
+[node name="Tree11" parent="Town/YSort" instance=ExtResource("5_x")]
+position = Vector2(480, 1330)
+
+[node name="Tree12" parent="Town/YSort" instance=ExtResource("5_x")]
+position = Vector2(980, 1340)
+
+[node name="Tree13" parent="Town/YSort" instance=ExtResource("3_x")]
+position = Vector2(1380, 1330)
+
+[node name="Tree14" parent="Town/YSort" instance=ExtResource("3_x")]
+position = Vector2(1820, 1320)
+
+[node name="Tree15" parent="Town/YSort" instance=ExtResource("4_x")]
+position = Vector2(2140, 1300)
+
+[node name="House0" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(420, 625)
+texture = ExtResource("7_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.3, 1.3)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F1" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(398, 512.68)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L2" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(398, 482.68)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F3" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(444, 530.152)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P4" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(420, 487.72)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_2")
+
+[node name="P5" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(420, 525.16)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_3")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House1" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(640, 600)
+texture = ExtResource("13_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.25, 1.25)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F6" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(618, 492)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L7" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(618, 462)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F8" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(664, 508.8)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P9" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(640, 468)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_4")
+
+[node name="P10" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(640, 504)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_5")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House2" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(960, 580)
+texture = ExtResource("14_x")
+offset = Vector2(0, -128)
+scale = Vector2(1.2, 1.2)
+
+[node name="House3" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1500, 605)
+texture = ExtResource("15_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.3, 1.3)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F11" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1478, 492.68)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L12" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(1478, 462.68)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F13" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1524, 510.152)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P14" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1500, 467.72)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_6")
+
+[node name="P15" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1500, 505.16)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_7")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House4" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1760, 625)
+texture = ExtResource("16_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.25, 1.25)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F16" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1738, 517)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L17" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(1738, 487)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F18" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1784, 533.8)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P19" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1760, 493)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_8")
+
+[node name="P20" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1760, 529)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_9")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House5" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1260, 590)
+texture = ExtResource("17_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.25, 1.25)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F21" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1238, 482)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L22" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(1238, 452)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F23" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1284, 498.8)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P24" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1260, 458)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_10")
+
+[node name="P25" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1260, 494)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_11")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House6" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(380, 1110)
+texture = ExtResource("13_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.25, 1.25)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F26" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(358, 1002)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L27" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(358, 972)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F28" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(404, 1018.8)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P29" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(380, 978)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_12")
+
+[node name="P30" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(380, 1014)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_13")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House7" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1960, 1130)
+texture = ExtResource("7_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.3, 1.3)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F31" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1938, 1017.68)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L32" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(1938, 987.68)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F33" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1984, 1035.152)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P34" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1960, 992.72)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_14")
+
+[node name="P35" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1960, 1030.16)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_15")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House8" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1180, 1170)
+texture = ExtResource("16_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.25, 1.25)
+
+[node name="House9" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(760, 1160)
+texture = ExtResource("15_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.3, 1.3)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F36" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(738, 1047.68)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L37" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(738, 1017.68)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F38" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(784, 1065.152)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P39" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(760, 1022.72)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_16")
+
+[node name="P40" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(760, 1060.16)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_17")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House10" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(180, 610)
+texture = ExtResource("16_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.25, 1.25)
+
+[node name="House11" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(2050, 615)
+texture = ExtResource("17_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.3, 1.3)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F41" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(2028, 502.68)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L42" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(2028, 472.68)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F43" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(2074, 520.152)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P44" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(2050, 477.72)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_18")
+
+[node name="P45" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(2050, 515.16)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_19")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House12" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1560, 1150)
+texture = ExtResource("15_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.25, 1.25)
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="F46" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1538, 1042)
+scale = Vector2(0.6, 0.6)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="L47" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(1538, 1012)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.85
+texture = ExtResource("10_x")
+texture_scale = 2.6
+script = ExtResource("11_x")
+base_energy = 0.85
+base_scale = 2.6
+flicker = 0.2
+
+[node name="F48" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1584, 1058.8)
+scale = Vector2(0.5, 0.5)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+z_index = 2
+
+[node name="P49" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1560, 1018)
+amount = 14
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(34, 6)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(10, -8)
+initial_velocity_min = 18.0
+initial_velocity_max = 40.0
+scale_amount_min = 1.2
+scale_amount_max = 2.6
+color_ramp = SubResource("Gradient_20")
+
+[node name="P50" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1560, 1054)
+amount = 10
+lifetime = 2.4
+preprocess = 2.4
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(40, 8)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(14, -20)
+initial_velocity_min = 30.0
+initial_velocity_max = 80.0
+scale_amount_min = 0.15
+scale_amount_max = 0.3
+color_ramp = SubResource("Gradient_21")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="House13" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(120, 1140)
+texture = ExtResource("13_x")
+offset = Vector2(0, -96)
+scale = Vector2(1.25, 1.25)
+
+[node name="S51" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(820, 860)
+texture = ExtResource("18_x")
+offset = Vector2(0, -12)
+
+[node name="F52" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(820, 854)
+scale = Vector2(0.42, 0.42)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="L53" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(820, 824)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.55
+texture = ExtResource("10_x")
+texture_scale = 1.7
+script = ExtResource("11_x")
+base_energy = 0.55
+base_scale = 1.7
+flicker = 0.2
+
+[node name="S54" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1340, 900)
+texture = ExtResource("18_x")
+offset = Vector2(0, -12)
+
+[node name="F55" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1340, 894)
+scale = Vector2(0.42, 0.42)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="L56" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(1340, 864)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.55
+texture = ExtResource("10_x")
+texture_scale = 1.7
+script = ExtResource("11_x")
+base_energy = 0.55
+base_scale = 1.7
+flicker = 0.2
+
+[node name="S57" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(560, 720)
+texture = ExtResource("18_x")
+offset = Vector2(0, -12)
+
+[node name="F58" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(560, 714)
+scale = Vector2(0.42, 0.42)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="L59" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(560, 684)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.55
+texture = ExtResource("10_x")
+texture_scale = 1.7
+script = ExtResource("11_x")
+base_energy = 0.55
+base_scale = 1.7
+flicker = 0.2
+
+[node name="S60" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1620, 760)
+texture = ExtResource("18_x")
+offset = Vector2(0, -12)
+
+[node name="F61" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1620, 754)
+scale = Vector2(0.42, 0.42)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="L62" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(1620, 724)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.55
+texture = ExtResource("10_x")
+texture_scale = 1.7
+script = ExtResource("11_x")
+base_energy = 0.55
+base_scale = 1.7
+flicker = 0.2
+
+[node name="S63" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1100, 980)
+texture = ExtResource("18_x")
+offset = Vector2(0, -12)
+
+[node name="F64" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1100, 974)
+scale = Vector2(0.42, 0.42)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="L65" type="PointLight2D" parent="Town/Lights"]
+position = Vector2(1100, 944)
+color = Color(1, 0.55, 0.25, 1)
+energy = 0.55
+texture = ExtResource("10_x")
+texture_scale = 1.7
+script = ExtResource("11_x")
+base_energy = 0.55
+base_scale = 1.7
+flicker = 0.2
+
+[node name="S66" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(300, 760)
+texture = ExtResource("19_x")
+offset = Vector2(0, -26)
+
+[node name="S67" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1880, 700)
+texture = ExtResource("20_x")
+offset = Vector2(0, -24)
+
+[node name="S68" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1450, 1030)
+texture = ExtResource("19_x")
+offset = Vector2(0, -26)
+
+[node name="S69" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(700, 1000)
+texture = ExtResource("20_x")
+offset = Vector2(0, -24)
+
+[node name="Sh70" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1080, 698)
+scale = Vector2(1.26, 0.945)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="Warlord" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1080, 700)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("22_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+scale = Vector2(1.8, 1.8)
+flip_h = true
+
+[node name="Sh72" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(880, 788)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U71" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(880, 790)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("23_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+
+[node name="Sh74" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1260, 638)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U73" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1260, 640)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("23_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+flip_h = true
+
+[node name="Sh76" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(760, 618)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U75" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(760, 620)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("23_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+
+[node name="Sh78" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1310, 838)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U77" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1310, 840)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("23_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+flip_h = true
+
+[node name="R79" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(980, 900)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("23_x")
+animation = &"run"
+script = ExtResource("24_x")
+from = Vector2(980, 900)
+to = Vector2(1240, 940)
+speed = 120.0
+delay = 0.0
+loop = true
+active = true
+
+[node name="R80" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1500, 820)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("23_x")
+animation = &"run"
+script = ExtResource("24_x")
+from = Vector2(1500, 820)
+to = Vector2(1700, 690)
+speed = 110.0
+delay = 0.8
+loop = true
+active = true
+
+[node name="Sh82" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(1420, 698)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U81" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1420, 700)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("25_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+flip_h = true
+
+[node name="Sh84" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(660, 838)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U83" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(660, 840)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("25_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+
+[node name="Sh85" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(470, 668)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="Guard" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(470, 670)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("26_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+
+[node name="Sh87" type="Sprite2D" parent="Town/YSort"]
+position = Vector2(500, 758)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U86" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(500, 760)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("27_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+
+[node name="Rider" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(372, 712)
+offset = Vector2(0, -38)
+sprite_frames = SubResource("SpriteFrames_36")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+
+[node name="R88" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1150, 1050)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("30_x")
+animation = &"run"
+script = ExtResource("24_x")
+from = Vector2(1150, 1050)
+to = Vector2(-150, 1100)
+speed = 150.0
+delay = 0.0
+loop = true
+active = true
+
+[node name="R89" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1350, 1000)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("31_x")
+animation = &"run"
+script = ExtResource("24_x")
+from = Vector2(1350, 1000)
+to = Vector2(-150, 980)
+speed = 170.0
+delay = 1.6
+loop = true
+active = true
+
+[node name="R90" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(980, 760)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("32_x")
+animation = &"run"
+script = ExtResource("24_x")
+from = Vector2(980, 760)
+to = Vector2(-150, 610)
+speed = 160.0
+delay = 3.0
+loop = true
+active = true
+
+[node name="R91" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1700, 1000)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("30_x")
+animation = &"run"
+script = ExtResource("24_x")
+from = Vector2(1700, 1000)
+to = Vector2(-150, 1060)
+speed = 155.0
+delay = 4.4
+loop = true
+active = true
+
+[node name="R92" type="AnimatedSprite2D" parent="Town/YSort"]
+position = Vector2(1600, 600)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("31_x")
+animation = &"run"
+script = ExtResource("24_x")
+from = Vector2(1600, 600)
+to = Vector2(-150, 650)
+speed = 165.0
+delay = 6.0
+loop = true
+active = true
+
+[node name="Throne" type="Node2D" parent="."]
+position = Vector2(0, 3000)
+
+[node name="Bg" type="Sprite2D" parent="Throne"]
+z_index = -10
+centered = false
+texture = ExtResource("33_x")
+
+[node name="S93" type="Sprite2D" parent="Throne"]
+position = Vector2(640, 92)
+texture = ExtResource("34_x")
+z_index = -5
+
+[node name="Ban94" type="AnimatedSprite2D" parent="Throne"]
+position = Vector2(340, 96)
+z_index = -5
+sprite_frames = SubResource("SpriteFrames_43")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="Ban95" type="AnimatedSprite2D" parent="Throne"]
+position = Vector2(500, 96)
+z_index = -5
+sprite_frames = SubResource("SpriteFrames_50")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="Ban96" type="AnimatedSprite2D" parent="Throne"]
+position = Vector2(780, 96)
+z_index = -5
+sprite_frames = SubResource("SpriteFrames_57")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="Ban97" type="AnimatedSprite2D" parent="Throne"]
+position = Vector2(940, 96)
+z_index = -5
+sprite_frames = SubResource("SpriteFrames_64")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="YSort" type="Node2D" parent="Throne"]
+y_sort_enabled = true
+
+[node name="S98" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(640, 246)
+texture = ExtResource("36_x")
+offset = Vector2(0, -48)
+scale = Vector2(1.35, 1.35)
+
+[node name="Sh99" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(640, 298)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="King" type="AnimatedSprite2D" parent="Throne/YSort"]
+position = Vector2(640, 300)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("37_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+
+[node name="Sh101" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(536, 338)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U100" type="AnimatedSprite2D" parent="Throne/YSort"]
+position = Vector2(536, 340)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("27_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+
+[node name="Sh103" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(744, 338)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="U102" type="AnimatedSprite2D" parent="Throne/YSort"]
+position = Vector2(744, 340)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("27_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+flip_h = true
+
+[node name="Sh104" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(820, 428)
+scale = Vector2(0.7, 0.525)
+texture = ExtResource("21_x")
+modulate = Color(1, 1, 1, 0.8)
+
+[node name="Lancelot" type="AnimatedSprite2D" parent="Throne/YSort"]
+position = Vector2(820, 430)
+offset = Vector2(0, -38)
+sprite_frames = ExtResource("38_x")
+animation = &"idle"
+script = ExtResource("9_x")
+autostart_anim = "idle"
+flip_h = true
+
+[node name="S105" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(470, 286)
+texture = ExtResource("39_x")
+offset = Vector2(0, -30)
+
+[node name="F106" type="AnimatedSprite2D" parent="Throne/YSort"]
+position = Vector2(470, 242)
+scale = Vector2(0.36, 0.36)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="L107" type="PointLight2D" parent="Lights"]
+position = Vector2(470, 3230)
+color = Color(1, 0.66, 0.36, 1)
+energy = 1.15
+texture = ExtResource("10_x")
+texture_scale = 2.8
+script = ExtResource("11_x")
+base_energy = 1.15
+base_scale = 2.8
+flicker = 0.2
+
+[node name="S108" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(810, 286)
+texture = ExtResource("39_x")
+offset = Vector2(0, -30)
+
+[node name="F109" type="AnimatedSprite2D" parent="Throne/YSort"]
+position = Vector2(810, 242)
+scale = Vector2(0.36, 0.36)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("8_x")
+animation = &"default"
+script = ExtResource("9_x")
+
+[node name="L110" type="PointLight2D" parent="Lights"]
+position = Vector2(810, 3230)
+color = Color(1, 0.66, 0.36, 1)
+energy = 1.15
+texture = ExtResource("10_x")
+texture_scale = 2.8
+script = ExtResource("11_x")
+base_energy = 1.15
+base_scale = 2.8
+flicker = 0.2
+
+[node name="S111" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(410, 470)
+texture = ExtResource("40_x")
+offset = Vector2(0, -84)
+
+[node name="S112" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(870, 470)
+texture = ExtResource("40_x")
+offset = Vector2(0, -84)
+
+[node name="S113" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(410, 650)
+texture = ExtResource("40_x")
+offset = Vector2(0, -84)
+
+[node name="S114" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(870, 650)
+texture = ExtResource("40_x")
+offset = Vector2(0, -84)
+
+[node name="S115" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(410, 830)
+texture = ExtResource("40_x")
+offset = Vector2(0, -84)
+
+[node name="S116" type="Sprite2D" parent="Throne/YSort"]
+position = Vector2(870, 830)
+texture = ExtResource("40_x")
+offset = Vector2(0, -84)
+
+[node name="Messenger" type="AnimatedSprite2D" parent="Throne/YSort"]
+position = Vector2(640, 1000)
+offset = Vector2(0, -38)
+sprite_frames = SubResource("SpriteFrames_36")
+animation = &"run"
+script = ExtResource("9_x")
+autostart_anim = "run"
+flip_h = false
+
+[node name="P117" type="CPUParticles2D" parent="Town/FX"]
+position = Vector2(1100, 600)
+amount = 60
+lifetime = 3.0
+preprocess = 3.0
+texture = ExtResource("12_x")
+emission_shape = 3
+emission_rect_extents = Vector2(1100, 600)
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(10, -14)
+initial_velocity_min = 8.0
+initial_velocity_max = 30.0
+scale_amount_min = 0.12
+scale_amount_max = 0.24
+color_ramp = SubResource("Gradient_65")
+material = SubResource("CanvasItemMaterial_1")
+
+[node name="Tint" type="CanvasModulate" parent="."]
+color = Color(0.34, 0.28, 0.46, 1)
+
+[node name="Camera" type="Camera2D" parent="."]
+position = Vector2(1700, 700)
+zoom = Vector2(1, 1)
+position_smoothing_enabled = false
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="Bars" type="Control" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Top" type="ColorRect" parent="UI/Bars"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 56.0
+mouse_filter = 2
+color = Color(0.02, 0.01, 0.03, 1)
+
+[node name="Bottom" type="ColorRect" parent="UI/Bars"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -56.0
+mouse_filter = 2
+color = Color(0.02, 0.01, 0.03, 1)
+
+[node name="Dialogue" parent="UI" instance=ExtResource("41_x")]
+
+[node name="Title" type="VBoxContainer" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -60.0
+alignment = 1
+mouse_filter = 2
+modulate = Color(1, 1, 1, 0)
+
+[node name="Big" type="Label" parent="UI/Title"]
+theme_override_colors/font_color = Color(1, 0.86, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.05, 0.05, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("42_x")
+theme_override_font_sizes/font_size = 84
+horizontal_alignment = 1
+text = "Thornbury"
+
+[node name="Small" type="Label" parent="UI/Title"]
+theme_override_colors/font_color = Color(0.95, 0.9, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.05, 0.05, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("43_x")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+text = "A border town under the protection of Camelot"
+
+[node name="Skip" type="HBoxContainer" parent="UI"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -44.0
+offset_right = -20.0
+offset_bottom = -14.0
+alignment = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="UI/Skip"]
+theme_override_colors/font_color = Color(0.85, 0.8, 0.7, 0.8)
+theme_override_fonts/font = ExtResource("44_x")
+theme_override_font_sizes/font_size = 16
+text = "Hold Esc to skip"
+vertical_alignment = 1
+
+[node name="Bar" type="ProgressBar" parent="UI/Skip"]
+custom_minimum_size = Vector2(70, 8)
+size_flags_vertical = 4
+max_value = 1.0
+show_percentage = false
+theme_override_styles/background = SubResource("StyleBoxFlat_66")
+theme_override_styles/fill = SubResource("StyleBoxFlat_67")
+
+[node name="Fade" type="ColorRect" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.02, 0.01, 0.03, 1)

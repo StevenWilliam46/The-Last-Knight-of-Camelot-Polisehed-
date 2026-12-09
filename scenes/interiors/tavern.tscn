@@ -1,0 +1,900 @@
+[gd_scene load_steps=70 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior.gd" id="1_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/tavern_bg.png" id="2_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/shelf_bottles.png" id="3_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/fireplace.png" id="4_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/fire.tres" id="5_x"]
+[ext_resource type="Script" path="res://scripts/entities/anim_prop.gd" id="6_x"]
+[ext_resource type="Texture2D" path="res://assets/fx/light.png" id="7_x"]
+[ext_resource type="Script" path="res://scripts/entities/flicker_light.gd" id="8_x"]
+[ext_resource type="Texture2D" path="res://assets/fx/dot.png" id="9_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/sconce.png" id="10_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/light_beam.png" id="11_x"]
+[ext_resource type="Script" path="res://scripts/entities/pulse.gd" id="12_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_tavern.tres" id="13_x"]
+[ext_resource type="PackedScene" path="res://scenes/entities/npc.tscn" id="14_x"]
+[ext_resource type="Texture2D" path="res://assets/fx/shadow.png" id="15_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/bar_counter.png" id="16_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/keg.png" id="17_x"]
+[ext_resource type="Texture2D" path="res://assets/props/barrel.png" id="18_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/table_a.png" id="19_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/stool.png" id="20_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/table_b.png" id="21_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/candle_flame.png" id="22_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/table_c.png" id="23_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_villager_red.tres" id="24_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_villager_purple.tres" id="25_x"]
+[ext_resource type="SpriteFrames" path="res://resources/frames/npc_farmer.tres" id="26_x"]
+[ext_resource type="Texture2D" path="res://assets/props/crate.png" id="27_x"]
+[ext_resource type="Texture2D" path="res://assets/interiors/sack.png" id="28_x"]
+[ext_resource type="PackedScene" path="res://scenes/entities/door.tscn" id="29_x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(1152, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(28, 768)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(28, 768)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(528, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5"]
+size = Vector2(528, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6"]
+size = Vector2(136, 20)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_7"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_8"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.4, 1, 1, 0.45, 0.15, 0.8, 0.8, 0.2, 0.1, 0)
+
+[sub_resource type="Gradient" id="Gradient_9"]
+offsets = PackedFloat32Array(0, 0.3, 1)
+colors = PackedColorArray(1, 0.97, 0.85, 0, 1, 0.97, 0.85, 0.55, 1, 0.97, 0.85, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_10"]
+size = Vector2(400, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_11"]
+size = Vector2(60, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12"]
+size = Vector2(34, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13"]
+size = Vector2(70, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_14"]
+size = Vector2(22, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_15"]
+size = Vector2(70, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_16"]
+size = Vector2(22, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_17"]
+size = Vector2(22, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_18"]
+atlas = ExtResource("22_x")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_19"]
+atlas = ExtResource("22_x")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_20"]
+atlas = ExtResource("22_x")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21"]
+atlas = ExtResource("22_x")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_22"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_18")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_19")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21")
+}],
+"loop": true,
+"name": &"default",
+"speed": 9
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_23"]
+size = Vector2(70, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_24"]
+size = Vector2(22, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_25"]
+size = Vector2(70, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_26"]
+size = Vector2(22, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_27"]
+size = Vector2(70, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_28"]
+size = Vector2(22, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_29"]
+size = Vector2(22, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30"]
+atlas = ExtResource("22_x")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31"]
+atlas = ExtResource("22_x")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32"]
+atlas = ExtResource("22_x")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33"]
+atlas = ExtResource("22_x")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_34"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33")
+}],
+"loop": true,
+"name": &"default",
+"speed": 9
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_35"]
+size = Vector2(34, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_36"]
+size = Vector2(34, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_37"]
+size = Vector2(34, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_38"]
+size = Vector2(44, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_39"]
+size = Vector2(44, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_40"]
+size = Vector2(30, 12)
+
+[node name="tavern" type="Node2D"]
+script = ExtResource("1_x")
+level_name = "The Rusty Tankard"
+music = "tavern"
+ambient = "fire"
+dark = false
+map_size = Vector2i(18, 12)
+
+[node name="Void" type="ColorRect" parent="."]
+z_index = -20
+offset_left = -1600.0
+offset_top = -1200.0
+offset_right = 2752.0
+offset_bottom = 1968.0
+mouse_filter = 2
+color = Color(0.07, 0.05, 0.09, 1)
+
+[node name="Background" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("2_x")
+centered = false
+
+[node name="FloorFX" type="Node2D" parent="."]
+z_index = -6
+
+[node name="WallDecor" type="Node2D" parent="."]
+z_index = -5
+
+[node name="YSort" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Particles" type="Node2D" parent="."]
+z_index = 30
+
+[node name="Lights" type="Node2D" parent="."]
+
+[node name="Darkness" type="CanvasModulate" parent="."]
+color = Color(0.8, 0.72, 0.66, 1)
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="Exits" type="Node2D" parent="."]
+
+[node name="Walls" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="W0" type="CollisionShape2D" parent="Walls"]
+position = Vector2(576, 100)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="W1" type="CollisionShape2D" parent="Walls"]
+position = Vector2(14, 384)
+shape = SubResource("RectangleShape2D_2")
+
+[node name="W2" type="CollisionShape2D" parent="Walls"]
+position = Vector2(1138, 384)
+shape = SubResource("RectangleShape2D_3")
+
+[node name="W3" type="CollisionShape2D" parent="Walls"]
+position = Vector2(264, 750)
+shape = SubResource("RectangleShape2D_4")
+
+[node name="W4" type="CollisionShape2D" parent="Walls"]
+position = Vector2(888, 750)
+shape = SubResource("RectangleShape2D_5")
+
+[node name="W5" type="CollisionShape2D" parent="Walls"]
+position = Vector2(576, 808)
+shape = SubResource("RectangleShape2D_6")
+
+[node name="start" type="Marker2D" parent="Spawns" groups=["spawn"]]
+position = Vector2(576, 656)
+
+[node name="Deco1" type="Sprite2D" parent="WallDecor"]
+position = Vector2(230, 104)
+scale = Vector2(1, 1)
+texture = ExtResource("3_x")
+
+[node name="Deco2" type="Sprite2D" parent="WallDecor"]
+position = Vector2(450, 104)
+scale = Vector2(1, 1)
+texture = ExtResource("3_x")
+
+[node name="Fireplace" type="Sprite2D" parent="WallDecor"]
+position = Vector2(890, 128)
+scale = Vector2(1, 1)
+texture = ExtResource("4_x")
+
+[node name="HearthFire" type="AnimatedSprite2D" parent="WallDecor"]
+position = Vector2(890, 196)
+scale = Vector2(0.62, 0.62)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("5_x")
+animation = &"default"
+script = ExtResource("6_x")
+
+[node name="HearthLight" type="PointLight2D" parent="Lights"]
+position = Vector2(890, 170)
+color = Color(1, 0.6, 0.3, 1)
+energy = 1.5
+texture = ExtResource("7_x")
+texture_scale = 4.2
+script = ExtResource("8_x")
+base_energy = 1.5
+base_scale = 4.2
+flicker = 0.12
+
+[node name="Fx3" type="CPUParticles2D" parent="Particles"]
+position = Vector2(890, 175)
+amount = 12
+lifetime = 1.6
+texture = ExtResource("9_x")
+emission_shape = 3
+emission_rect_extents = Vector2(28, 4)
+direction = Vector2(0, -1)
+spread = 25.0
+gravity = Vector2(0, -25)
+initial_velocity_min = 20.0
+initial_velocity_max = 50.0
+scale_amount_min = 0.12
+scale_amount_max = 0.25
+color_ramp = SubResource("Gradient_8")
+preprocess = 1.6
+material = SubResource("CanvasItemMaterial_7")
+
+[node name="Deco4" type="Sprite2D" parent="WallDecor"]
+position = Vector2(700, 128)
+scale = Vector2(1, 1)
+texture = ExtResource("10_x")
+
+[node name="Fire5" type="AnimatedSprite2D" parent="WallDecor"]
+position = Vector2(700, 112)
+scale = Vector2(0.22, 0.22)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("5_x")
+animation = &"default"
+script = ExtResource("6_x")
+
+[node name="Light6" type="PointLight2D" parent="Lights"]
+position = Vector2(700, 110)
+color = Color(1, 0.72, 0.42, 1)
+energy = 0.8
+texture = ExtResource("7_x")
+texture_scale = 1.6
+script = ExtResource("8_x")
+base_energy = 0.8
+base_scale = 1.6
+flicker = 0.12
+
+[node name="Deco7" type="Sprite2D" parent="WallDecor"]
+position = Vector2(1060, 128)
+scale = Vector2(1, 1)
+texture = ExtResource("10_x")
+
+[node name="Fire8" type="AnimatedSprite2D" parent="WallDecor"]
+position = Vector2(1060, 112)
+scale = Vector2(0.22, 0.22)
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("5_x")
+animation = &"default"
+script = ExtResource("6_x")
+
+[node name="Light9" type="PointLight2D" parent="Lights"]
+position = Vector2(1060, 110)
+color = Color(1, 0.72, 0.42, 1)
+energy = 0.8
+texture = ExtResource("7_x")
+texture_scale = 1.6
+script = ExtResource("8_x")
+base_energy = 0.8
+base_scale = 1.6
+flicker = 0.12
+
+[node name="Beam10" type="Sprite2D" parent="FloorFX"]
+material = SubResource("CanvasItemMaterial_7")
+modulate = Color(1, 0.95, 0.8, 0.4)
+position = Vector2(620, 140)
+scale = Vector2(0.85, 0.85)
+centered = false
+offset = Vector2(-60, 0)
+texture = ExtResource("11_x")
+script = ExtResource("12_x")
+speed = 0.6
+amount = 0.18
+
+[node name="Fx11" type="CPUParticles2D" parent="Particles"]
+position = Vector2(645.5, 284.5)
+amount = 14
+lifetime = 6.0
+texture = ExtResource("9_x")
+emission_shape = 3
+emission_rect_extents = Vector2(29.75, 59.5)
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, -1.5)
+initial_velocity_min = 2.0
+initial_velocity_max = 7.0
+scale_amount_min = 0.12
+scale_amount_max = 0.28
+color_ramp = SubResource("Gradient_9")
+preprocess = 6.0
+material = SubResource("CanvasItemMaterial_7")
+
+[node name="Bertha" parent="YSort" instance=ExtResource("14_x")]
+position = Vector2(340, 262)
+npc_name = "Bertha"
+dialogue_id = "tavern"
+frames = ExtResource("13_x")
+bubble = "shop"
+face_left = false
+crown = false
+wander_radius = 0.0
+
+[node name="Bar" type="StaticBody2D" parent="YSort"]
+position = Vector2(340, 332)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Bar"]
+position = Vector2(0, -2)
+scale = Vector2(3.6364, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Bar"]
+offset = Vector2(0, -44)
+texture = ExtResource("16_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Bar"]
+position = Vector2(0, -20)
+shape = SubResource("RectangleShape2D_10")
+
+[node name="Keg" type="StaticBody2D" parent="YSort"]
+position = Vector2(604, 270)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Keg"]
+position = Vector2(0, -2)
+scale = Vector2(0.6182, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Keg"]
+offset = Vector2(0, -30)
+texture = ExtResource("17_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Keg"]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_11")
+
+[node name="BarrelA" type="StaticBody2D" parent="YSort"]
+position = Vector2(70, 280)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/BarrelA"]
+position = Vector2(0, -2)
+scale = Vector2(0.3636, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/BarrelA"]
+offset = Vector2(0, -26)
+texture = ExtResource("18_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/BarrelA"]
+position = Vector2(0, -9)
+shape = SubResource("RectangleShape2D_12")
+
+[node name="BarGlow" type="PointLight2D" parent="Lights"]
+position = Vector2(340, 300)
+color = Color(1, 0.8, 0.55, 1)
+energy = 0.6
+texture = ExtResource("7_x")
+texture_scale = 2.4
+script = ExtResource("8_x")
+base_energy = 0.6
+base_scale = 2.4
+flicker = 0.12
+
+[node name="Table0" type="StaticBody2D" parent="YSort"]
+position = Vector2(260, 520)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Table0"]
+position = Vector2(0, -2)
+scale = Vector2(0.8364, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Table0"]
+offset = Vector2(0, -36)
+texture = ExtResource("19_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Table0"]
+position = Vector2(0, -11)
+shape = SubResource("RectangleShape2D_13")
+
+[node name="StoolR0" type="StaticBody2D" parent="YSort"]
+position = Vector2(322, 526)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/StoolR0"]
+position = Vector2(0, -2)
+scale = Vector2(0.2909, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/StoolR0"]
+offset = Vector2(0, -18)
+texture = ExtResource("20_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/StoolR0"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_14")
+
+[node name="Table1" type="StaticBody2D" parent="YSort"]
+position = Vector2(560, 470)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Table1"]
+position = Vector2(0, -2)
+scale = Vector2(0.8364, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Table1"]
+offset = Vector2(0, -36)
+texture = ExtResource("21_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Table1"]
+position = Vector2(0, -11)
+shape = SubResource("RectangleShape2D_15")
+
+[node name="StoolL1" type="StaticBody2D" parent="YSort"]
+position = Vector2(498, 476)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/StoolL1"]
+position = Vector2(0, -2)
+scale = Vector2(0.2909, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/StoolL1"]
+offset = Vector2(0, -18)
+texture = ExtResource("20_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/StoolL1"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_16")
+
+[node name="StoolR1" type="StaticBody2D" parent="YSort"]
+position = Vector2(622, 476)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/StoolR1"]
+position = Vector2(0, -2)
+scale = Vector2(0.2909, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/StoolR1"]
+offset = Vector2(0, -18)
+texture = ExtResource("20_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/StoolR1"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_17")
+
+[node name="Anim12" type="AnimatedSprite2D" parent="YSort/Table1"]
+position = Vector2(0, -62)
+sprite_frames = SubResource("SpriteFrames_22")
+animation = &"default"
+script = ExtResource("6_x")
+
+[node name="Light13" type="PointLight2D" parent="YSort/Table1"]
+position = Vector2(0, -62)
+color = Color(1, 0.78, 0.45, 1)
+energy = 0.45
+texture = ExtResource("7_x")
+texture_scale = 1.2
+script = ExtResource("8_x")
+base_energy = 0.45
+base_scale = 1.2
+flicker = 0.12
+
+[node name="Table2" type="StaticBody2D" parent="YSort"]
+position = Vector2(820, 560)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Table2"]
+position = Vector2(0, -2)
+scale = Vector2(0.8364, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Table2"]
+offset = Vector2(0, -36)
+texture = ExtResource("23_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Table2"]
+position = Vector2(0, -11)
+shape = SubResource("RectangleShape2D_23")
+
+[node name="StoolL2" type="StaticBody2D" parent="YSort"]
+position = Vector2(758, 566)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/StoolL2"]
+position = Vector2(0, -2)
+scale = Vector2(0.2909, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/StoolL2"]
+offset = Vector2(0, -18)
+texture = ExtResource("20_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/StoolL2"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_24")
+
+[node name="Table3" type="StaticBody2D" parent="YSort"]
+position = Vector2(1010, 420)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Table3"]
+position = Vector2(0, -2)
+scale = Vector2(0.8364, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Table3"]
+offset = Vector2(0, -36)
+texture = ExtResource("19_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Table3"]
+position = Vector2(0, -11)
+shape = SubResource("RectangleShape2D_25")
+
+[node name="StoolL3" type="StaticBody2D" parent="YSort"]
+position = Vector2(948, 426)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/StoolL3"]
+position = Vector2(0, -2)
+scale = Vector2(0.2909, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/StoolL3"]
+offset = Vector2(0, -18)
+texture = ExtResource("20_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/StoolL3"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_26")
+
+[node name="Table4" type="StaticBody2D" parent="YSort"]
+position = Vector2(300, 690)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Table4"]
+position = Vector2(0, -2)
+scale = Vector2(0.8364, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Table4"]
+offset = Vector2(0, -36)
+texture = ExtResource("21_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Table4"]
+position = Vector2(0, -11)
+shape = SubResource("RectangleShape2D_27")
+
+[node name="StoolL4" type="StaticBody2D" parent="YSort"]
+position = Vector2(238, 696)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/StoolL4"]
+position = Vector2(0, -2)
+scale = Vector2(0.2909, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/StoolL4"]
+offset = Vector2(0, -18)
+texture = ExtResource("20_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/StoolL4"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_28")
+
+[node name="StoolR4" type="StaticBody2D" parent="YSort"]
+position = Vector2(362, 696)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/StoolR4"]
+position = Vector2(0, -2)
+scale = Vector2(0.2909, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/StoolR4"]
+offset = Vector2(0, -18)
+texture = ExtResource("20_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/StoolR4"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_29")
+
+[node name="Anim14" type="AnimatedSprite2D" parent="YSort/Table4"]
+position = Vector2(0, -62)
+sprite_frames = SubResource("SpriteFrames_34")
+animation = &"default"
+script = ExtResource("6_x")
+
+[node name="Light15" type="PointLight2D" parent="YSort/Table4"]
+position = Vector2(0, -62)
+color = Color(1, 0.78, 0.45, 1)
+energy = 0.45
+texture = ExtResource("7_x")
+texture_scale = 1.2
+script = ExtResource("8_x")
+base_energy = 0.45
+base_scale = 1.2
+flicker = 0.12
+
+[node name="Regular1" parent="YSort" instance=ExtResource("14_x")]
+position = Vector2(198, 520)
+npc_name = "Old Wat"
+dialogue_id = "patron1"
+frames = ExtResource("24_x")
+bubble = "talk"
+face_left = false
+crown = false
+wander_radius = 0.0
+
+[node name="Regular2" parent="YSort" instance=ExtResource("14_x")]
+position = Vector2(882, 560)
+npc_name = "Maudie"
+dialogue_id = "patron2"
+frames = ExtResource("25_x")
+bubble = "talk"
+face_left = true
+crown = false
+wander_radius = 0.0
+
+[node name="Regular3" parent="YSort" instance=ExtResource("14_x")]
+position = Vector2(1072, 420)
+npc_name = "Hob's Cousin"
+dialogue_id = "patron3"
+frames = ExtResource("26_x")
+bubble = "talk"
+face_left = true
+crown = false
+wander_radius = 0.0
+
+[node name="Barrel0" type="StaticBody2D" parent="YSort"]
+position = Vector2(70, 620)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Barrel0"]
+position = Vector2(0, -2)
+scale = Vector2(0.3636, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Barrel0"]
+offset = Vector2(0, -26)
+texture = ExtResource("18_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Barrel0"]
+position = Vector2(0, -9)
+shape = SubResource("RectangleShape2D_35")
+
+[node name="Barrel1" type="StaticBody2D" parent="YSort"]
+position = Vector2(70, 700)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Barrel1"]
+position = Vector2(0, -2)
+scale = Vector2(0.3636, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Barrel1"]
+offset = Vector2(0, -26)
+texture = ExtResource("18_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Barrel1"]
+position = Vector2(0, -9)
+shape = SubResource("RectangleShape2D_36")
+
+[node name="Barrel2" type="StaticBody2D" parent="YSort"]
+position = Vector2(120, 700)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Barrel2"]
+position = Vector2(0, -2)
+scale = Vector2(0.3636, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Barrel2"]
+offset = Vector2(0, -26)
+texture = ExtResource("18_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Barrel2"]
+position = Vector2(0, -9)
+shape = SubResource("RectangleShape2D_37")
+
+[node name="Crate0" type="StaticBody2D" parent="YSort"]
+position = Vector2(1082, 690)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Crate0"]
+position = Vector2(0, -2)
+scale = Vector2(0.4364, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Crate0"]
+offset = Vector2(0, -24)
+texture = ExtResource("27_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Crate0"]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_38")
+
+[node name="Crate1" type="StaticBody2D" parent="YSort"]
+position = Vector2(1032, 700)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Crate1"]
+position = Vector2(0, -2)
+scale = Vector2(0.4364, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Crate1"]
+offset = Vector2(0, -24)
+texture = ExtResource("27_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Crate1"]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_39")
+
+[node name="Sack" type="StaticBody2D" parent="YSort"]
+position = Vector2(1072, 620)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shadow" type="Sprite2D" parent="YSort/Sack"]
+position = Vector2(0, -2)
+scale = Vector2(0.4, 0.42)
+modulate = Color(1, 1, 1, 0.8)
+texture = ExtResource("15_x")
+
+[node name="Sprite" type="Sprite2D" parent="YSort/Sack"]
+offset = Vector2(0, -22)
+texture = ExtResource("28_x")
+
+[node name="Collision" type="CollisionShape2D" parent="YSort/Sack"]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_40")
+
+[node name="ExitDoor" parent="Exits" instance=ExtResource("29_x")]
+position = Vector2(576, 738)
+target_scene = "res://scenes/world/village.tscn"
+target_spawn = "from_tavern"
+place_name = "Avalon Vale"
+prompt = "Leave"
+enter_dir = Vector2(0, 1)
+show_arrow = true
+glow_color = Color(1, 0.92, 0.7, 0.45)
+
+[node name="DoorLight" type="PointLight2D" parent="Lights"]
+position = Vector2(576, 758)
+color = Color(1, 0.93, 0.78, 1)
+energy = 0.7
+texture = ExtResource("7_x")
+texture_scale = 2.2

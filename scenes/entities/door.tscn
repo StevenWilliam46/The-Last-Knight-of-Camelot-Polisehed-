@@ -1,0 +1,83 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/entities/door.gd" id="1_door"]
+[ext_resource type="Texture2D" path="res://assets/interiors/soft_glow.png" id="2_door"]
+[ext_resource type="Texture2D" path="res://assets/ui/arrow.png" id="3_door"]
+[ext_resource type="Texture2D" path="res://assets/ui/key.png" id="4_door"]
+[ext_resource type="FontFile" path="res://assets/fonts/PixelifySans-Bold.ttf" id="5_door"]
+
+[sub_resource type="CanvasItemMaterial" id="Mat_add"]
+blend_mode = 1
+
+[sub_resource type="CircleShape2D" id="Shape_interact"]
+radius = 42.0
+
+[sub_resource type="RectangleShape2D" id="Shape_trigger"]
+size = Vector2(72, 26)
+
+[node name="Door" type="Node2D"]
+script = ExtResource("1_door")
+
+[node name="Glow" type="Sprite2D" parent="."]
+material = SubResource("Mat_add")
+position = Vector2(0, -14)
+scale = Vector2(1.3, 0.75)
+texture = ExtResource("2_door")
+
+[node name="Interact" type="Area2D" parent="."]
+position = Vector2(0, -10)
+collision_layer = 16
+collision_mask = 0
+monitoring = false
+
+[node name="Shape" type="CollisionShape2D" parent="Interact"]
+shape = SubResource("Shape_interact")
+
+[node name="Trigger" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="Shape" type="CollisionShape2D" parent="Trigger"]
+shape = SubResource("Shape_trigger")
+
+[node name="Arrow" type="Node2D" parent="."]
+z_index = 60
+
+[node name="Icon" type="Sprite2D" parent="Arrow"]
+texture = ExtResource("3_door")
+
+[node name="Prompt" type="Node2D" parent="."]
+z_index = 70
+position = Vector2(0, -86)
+
+[node name="Key" type="Sprite2D" parent="Prompt"]
+position = Vector2(-4, -2)
+scale = Vector2(2, 2)
+texture = ExtResource("4_door")
+
+[node name="E" type="Label" parent="Prompt"]
+offset_left = -16.0
+offset_top = -17.0
+offset_right = 8.0
+offset_bottom = 9.0
+theme_override_colors/font_color = Color(0.24, 0.17, 0.12, 1)
+theme_override_fonts/font = ExtResource("5_door")
+theme_override_font_sizes/font_size = 16
+text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Prompt"]
+offset_left = -160.0
+offset_top = -48.0
+offset_right = 160.0
+offset_bottom = -20.0
+theme_override_colors/font_color = Color(1, 0.9, 0.55, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.08, 0.1, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("5_door")
+theme_override_font_sizes/font_size = 18
+text = "Enter"
+horizontal_alignment = 1
+vertical_alignment = 1
